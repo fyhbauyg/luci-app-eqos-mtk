@@ -31,7 +31,7 @@ jobs:
           curl -fsSL -o APKINDEX.tar.gz \
             https://dl-cdn.alpinelinux.org/alpine/edge/main/x86_64/APKINDEX.tar.gz
           tar -xzf APKINDEX.tar.gz APKINDEX
-          apkfile=$(awk 'BEGIN{RS=""; FS="\n"} $1=="P:apk-tools-static" { for (i=1;i<=NF;i++) if ($i ~ /^V:/) { print "apk-tools-static-" substr($i,3) ".apk" } }' APKINDEX | head -n1)
+          apkfile=$(awk 'BEGIN{RS=""; FS="\n"} { is=0; v=""; for (i=1;i<=NF;i++) { if ($i=="P:apk-tools-static") is=1; if ($i ~ /^V:/) v=substr($i,3) } if (is) print "apk-tools-static-" v ".apk" }' APKINDEX | head -n1)
           echo "apk-tools-static package: $apkfile"
           test -n "$apkfile"
           curl -fsSL -o "$apkfile" \
