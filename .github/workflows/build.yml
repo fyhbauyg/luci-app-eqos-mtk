@@ -47,6 +47,8 @@ jobs:
             package/luci-app-eqos-mtk \
             build/apk-root \
             build/apk-scripts
+          # apk mkpkg records file ownership; stage as root like OpenWrt's fakeroot build.
+          sudo chown -R 0:0 build/apk-root build/apk-scripts
 
       - name: Build apk
         run: |
