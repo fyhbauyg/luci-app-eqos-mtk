@@ -1,0 +1,4 @@
+build/
+.apk-tools/
+__pycache__/
+*.pyc

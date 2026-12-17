@@ -1,0 +1,17 @@
+{
+	"luci-app-eqos": {
+		"description": "Grant access to C2000MAX rate limiting",
+		"read": {
+			"ubus": {
+				"c2000max.eqos": [ "status" ]
+			},
+			"uci": [ "eqos" ]
+		},
+		"write": {
+			"ubus": {
+				"c2000max.eqos": [ "apply" ]
+			},
+			"uci": [ "eqos" ]
+		}
+	}
+}
