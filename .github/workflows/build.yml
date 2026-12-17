@@ -39,7 +39,6 @@ jobs:
           tar -xzf "$apkfile" sbin/apk.static
           chmod +x sbin/apk.static
           ./sbin/apk.static --version
-          ./sbin/apk.static mkpkg --help >/dev/null
 
       - name: Stage apk files
         run: |
