@@ -12,13 +12,15 @@ C2000MAX 加速感知的 IP / MAC 限速 LuCI 插件（C2000MAX acceleration-awa
 
 ## 下载
 
-到 [Releases](../../releases) 下载：
+到 [Releases](https://github.com/fyhbauyg/luci-app-eqos-mtk/releases/tag/v26.235.1-r9) 下载：
 
 | 文件 | 适用包管理器 |
 |---|---|
-| `luci-app-eqos-mtk_26.235.1-r9_all.ipk` | opkg（OpenWrt 24.10 及更早风格） |
-| `luci-app-eqos-mtk-26.235.1-r9.apk` | apk / apk-tools 3（OpenWrt 25.12+，本仓库源分支默认 `CONFIG_USE_APK=y`） |
-| `SHA256SUMS` | 校验值 |
+| [luci-app-eqos-mtk_26.235.1-r9_all.ipk](https://github.com/fyhbauyg/luci-app-eqos-mtk/releases/download/v26.235.1-r9/luci-app-eqos-mtk_26.235.1-r9_all.ipk) | opkg（OpenWrt 24.10 及更早风格） |
+| [luci-app-eqos-mtk-26.235.1-r9.apk](https://github.com/fyhbauyg/luci-app-eqos-mtk/releases/download/v26.235.1-r9/luci-app-eqos-mtk-26.235.1-r9.apk) | apk / apk-tools 3（OpenWrt 25.12+，本仓库源分支默认 `CONFIG_USE_APK=y`） |
+| [SHA256SUMS](https://github.com/fyhbauyg/luci-app-eqos-mtk/releases/download/v26.235.1-r9/SHA256SUMS) | 校验值 |
+
+包文件也同步放在本仓库 `dist/` 目录。
 
 ## 安装
 
